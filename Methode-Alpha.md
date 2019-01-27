@@ -1,0 +1,1 @@
+https://nicolasberetti.com/2012/12/31/comment-la-methode-alpha-utilise-la-psychoacoustique-pour-vous-aider-a-travailler-plus-vite-et-aussi-digipill/
