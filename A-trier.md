@@ -1,4 +1,4 @@
-Methode Agile : très efficace et très appliquée
+
 Définition : projet qui évolue au fur et a mesure qu’il se contruit : scrumb : scrumbMaster : lui qui choisit la direction (réorganiser le projet)  / pear programming : réorientation permanente : généralement en interaction avec le client : 
 Outil permettant de valider ou de réorienter. 
 Avancer par étape nouvelle demande client + reunion d’équipe / client les équipes sont la pour communiquer et s’entraider / grandiir dans le sens du résultat final .
