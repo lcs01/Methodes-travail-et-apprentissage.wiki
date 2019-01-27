@@ -1,4 +1,1 @@
-. 
-
-https://nicolasberetti.com/ressources/comment-apprendre-la-lecture-rapide-en-10-min/
-https://nicolasberetti.com/2012/12/31/comment-la-methode-alpha-utilise-la-psychoacoustique-pour-vous-aider-a-travailler-plus-vite-et-aussi-digipill/
+.Une todo list, ou liste de tâches, est un procédé qui se veut simple et efficace pour gérer les tâches d'un projet. Ces tâches peuvent être indépendantes ou devoir, au contraire, être accomplies dans un certain ordre. Wikipédia
