@@ -1,0 +1,1 @@
+https://nicolasberetti.com/ressources/comment-apprendre-la-lecture-rapide-en-10-min/
