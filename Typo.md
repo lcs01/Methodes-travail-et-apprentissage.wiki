@@ -10,6 +10,4 @@ Sur votre terminal tapez la commande :
 
 -tapez typespeed sur votre terminal pour lancer l'application 
 
--ensuite suivez les instructions 
-
 *possibilité d'utiliser différents langages, ce qui permet d'apprendre du vocabulaire en anglais par exemple. 
