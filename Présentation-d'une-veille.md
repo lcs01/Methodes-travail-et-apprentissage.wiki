@@ -1,1 +1,1 @@
-2 minutes en anglais, 20 minutes en tout. 
+20 à 30 minutes avec 2 minutes en anglais.
