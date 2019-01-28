@@ -1,4 +1,4 @@
-Apprendre à taper rapidement et clairement au clavier : 
+Apprendre à taper rapidement et clairement au clavier
 
 
 typespeed  : 
