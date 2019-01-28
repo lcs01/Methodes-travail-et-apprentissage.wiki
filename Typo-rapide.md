@@ -1,7 +1,7 @@
 Apprendre à taper rapidement et clairement au clavier
 
 
-typespeed  : 
+ - Typespeed
 
 Sur votre terminal tapez la commande : 
 
